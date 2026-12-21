@@ -13,7 +13,7 @@ export default function Contact() {
             method="POST"
           >
             {/* first */}
-            <div className="form-group">
+            <div className="mb-3">
               <input
                 type="text"
                 name="firstName"
@@ -22,7 +22,7 @@ export default function Contact() {
               />
             </div>
             {/* email */}
-            <div className="form-group">
+            <div className="mb-3">
               <input
                 type="email"
                 name="email"
@@ -31,7 +31,7 @@ export default function Contact() {
               />
             </div>
             {/* subject */}
-            <div className="form-group">
+            <div className="mb-3">
               <input
                 type="text"
                 name="subject"
@@ -49,7 +49,7 @@ export default function Contact() {
               />
             </div>
             {/* submit */}
-            <div className="form-group mt-3">
+            <div className="mb-3 mt-3">
               <input
                 type="submit"
                 value="Send"
