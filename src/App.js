@@ -10,7 +10,7 @@ import SingleProduct from "./pages/SingleProductPage";
 import Cart from "./pages/CartPage.js";
 import Default from "./pages/Default.js";
 
-import { Route, Switch } from "react-router-dom";
+import { Route, Routes } from "react-router-dom";
 
 import Navbar from "./components/Navbar";
 import Sidebar from "./components/Sidebar";
@@ -24,15 +24,15 @@ class App extends Component {
         <Navbar />
         <Sidebar />
         <SideCart />
-        <Switch>
-          <Route path="/" exact component={Home} />
-          <Route path="/about" component={About} />
-          <Route path="/contact" component={Contact} />
-          <Route path="/products" exact component={Products} />
-          <Route path="/products/:id" component={SingleProduct} />
-          <Route path="/cart" component={Cart} />
-          <Route component={Default} />
-        </Switch>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/contact" element={<Contact />} />
+          <Route path="/products" element={<Products />} />
+          <Route path="/products/:id" element={<SingleProduct />} />
+          <Route path="/cart" element={<Cart />} />
+          <Route path="*" element={<Default />} />
+        </Routes>
         <Footer />
       </>
     );
